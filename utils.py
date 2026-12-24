@@ -30,5 +30,4 @@ def dividir_chunks(documentos):
 
 def vetorizar_chunks(chunks):
     embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
-    db = Chroma.from_documents(chunks, embeddings, persist_directory='database')
-    print(f'DB criado {db}')
+    Chroma.from_documents(chunks, embeddings, persist_directory='database')
